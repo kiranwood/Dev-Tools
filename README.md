@@ -1,7 +1,5 @@
 # Dev Tool
 
-**PG29 Pipelines**
-
 ## About the Project
 
 This project is to design and implement a dev tool that improves efficiency and workflow.
